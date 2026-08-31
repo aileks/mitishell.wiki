@@ -11,7 +11,7 @@ Mitishell keeps optional features isolated. If an outside tool or service is una
 
 ## Reminders
 
-Reminders need a working user systemd session with `systemd-run` and `systemctl`.
+Reminders need a working user systemd session with `systemd-run` and `systemctl`. Sorry to all systemd haters.
 
 ## Updates
 
