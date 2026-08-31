@@ -37,8 +37,6 @@ Usage: mitishell <command>
   version                           show the version
 ```
 
-When using a development checkout, prefix commands with `bin/` and set `MITISHELL_QS_PATH` to the repository's `shell` directory.
-
 ## Bar layout
 
 `bar.layout` stores the built-in widgets assigned to the bar's `left`, `center`, `right`, and `hidden` sections. A widget can appear once, and the center accepts at most three. Drag widgets directly on the bar or arrange them in Settings > System. Responsive overflow never changes the saved layout.
