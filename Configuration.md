@@ -7,25 +7,34 @@ Every settings change uses the same strict validation as the CLI. Invalid values
 ## CLI
 
 ```bash
-mitishell config path
-mitishell config validate
-mitishell config get bar.outputs
-mitishell config set weather.enabled true
-mitishell weather location "New York"
-mitishell weather location auto
-mitishell notifications dnd
-mitishell power menu
-mitishell settings
-mitishell settings audio
-mitishell emoji
-mitishell launcher
-mitishell actions
-mitishell capture region
-mitishell capture output
-mitishell capture text
-mitishell record region
-mitishell keybinds
-mitishell night-light status
+Usage: mitishell <command>
+
+  ping                              check the running shell
+  reload                            reload the shell
+  doctor                            run environment checks
+  config path|validate|get|set      manage the config file
+  weather location <place...|auto>  set the weather location
+  settings [page]                   toggle Settings, optionally on a page
+  network                           open the network settings page
+  bluetooth                         open the bluetooth settings page
+  osd [flags]                       show a custom OSD
+  reminder [minutes|list|clear]     manage reminders
+  night-light on|off|toggle|status  control the night light
+  emoji                             toggle the emoji picker
+  clipboard                         open the clipboard history view
+  launcher                          toggle the application launcher
+  actions                           open the Actions menu
+  capture <region|window|output|text|qr>
+                                    capture a screenshot, text, or QR code
+  record <region|output|stop>       start or stop a screen recording
+  keybinds                          toggle the keybind viewer
+  volume up|down|mute|set <0-150>   control the volume
+  mic up|down|mute|set <0-150>      control the microphone
+  brightness up|down|set <0-100>    control the brightness
+  notifications dnd                 toggle do not disturb
+  power menu                        open the power menu
+  help                              show this help
+  version                           show the version
 ```
 
 When using a development checkout, prefix commands with `bin/` and set `MITISHELL_QS_PATH` to the repository's `shell` directory.
