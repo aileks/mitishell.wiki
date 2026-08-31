@@ -13,5 +13,3 @@ This wiki covers installation, configuration, commands, features, and optional i
 - [Launcher and tools](Launcher-and-tools)
 - [Weather](Weather)
 - [Night light and reminders](Night-light-and-reminders)
-
-Mitishell is designed as one focused desktop flow. Missing optional tools hide or disable only their related features.
